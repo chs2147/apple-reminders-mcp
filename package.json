@@ -1,0 +1,17 @@
+{
+  "name": "apple-reminders-mcp",
+  "version": "1.0.0",
+  "description": "Apple Reminders MCP server using EventKit via Swift",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "swiftc reminders_helper.swift -o reminders_helper"
+  },
+  "keywords": ["mcp", "apple", "reminders", "macos"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}

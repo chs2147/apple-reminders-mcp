@@ -1,0 +1,9 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# 컴파일된 Swift 바이너리 (플랫폼/아키텍처별로 재컴파일 필요)
+reminders_helper
+
+# macOS
+.DS_Store
